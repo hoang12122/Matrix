@@ -1,0 +1,6 @@
+{
+  "name": "Matrix Algebra Master",
+  "description": "Ứng dụng giải toán ma trận, định thức, hệ phương trình, vectơ, không gian vectơ và trợ lý AI giải thích chi tiết từng bước.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
